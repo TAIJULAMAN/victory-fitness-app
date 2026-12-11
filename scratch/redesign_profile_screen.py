@@ -1,6 +1,8 @@
 import re
 import os
 
+import utils.transport
+import utils.session
 profile_path = r"d:\RAJUAN-PERSONAL\VSCODE\victora\victory-fitness-app\app\(tabs)\profile.tsx"
 
 with open(profile_path, "r", encoding="utf-8") as f:
